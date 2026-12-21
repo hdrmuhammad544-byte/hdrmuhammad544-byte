@@ -1,7 +1,7 @@
-<div align="center">
+ <div align="center">
 
 <a href="https://github.com/hdrmuhammad544-byte">
-  <img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:020617,45:064E3B,100:10B981&text=HAIDAR%20MUHAMMAD&fontColor=ECFDF5&fontSize=38&fontAlignY=42&desc=Frontend%20Development%20%7C%20Software%20Engineering&descSize=15&descAlignY=63&animation=fadeIn" width="100%" alt="Custom dark emerald profile banner" />
+  <img src="./assets/emerald-banner.svg" width="100%" alt="Haidar Muhammad - Developer Portfolio" />
 </a>
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2800&pause=1000&color=34D399&center=true&vCenter=true&width=650&lines=Building+thoughtful+web+experiences.;Turning+design+into+responsive+interfaces.;Learning%2C+shipping%2C+and+improving+every+day." alt="Typing introduction" />
@@ -15,21 +15,51 @@
 
 ---
 
-## About
+## <img src="https://img.shields.io/badge/01-IDENTITY-064E3B?style=for-the-badge&logo=visualstudiocode&logoColor=34D399" />
 
-```yaml
-name: Haidar Muhammad
-role: Frontend Developer
-interests:
-  - Frontend Engineering
-  - UI/UX Design
-  - Web Application Development
-currently_learning:
-  - Next.js
-  - TypeScript
-  - Frontend Architecture
-principle: "Build with purpose. Learn with curiosity."
+<div align="center">
+
+<img src="https://img.shields.io/badge/●%20●%20●-PROFILE.ts-1E1E1E?style=flat-square&labelColor=252526" />
+
+</div>
+
+```typescript
+// ─────────────────────────────────────────
+//  DEVELOPER PROFILE
+//  github.com/hdrmuhammad544-byte
+// ─────────────────────────────────────────
+
+const developer = {
+  name: "Haidar Muhammad",
+  role: "Frontend Developer",
+
+  passion: [
+    "Frontend Engineering",
+    "UI/UX Design",
+    "Web Application Development"
+  ],
+
+  technologies: {
+    core: ["JavaScript", "TypeScript", "Vue.js", "Next.js"],
+    exploring: ["React", "Frontend Architecture"]
+  },
+
+  philosophy:
+    "Build with purpose. Learn with curiosity.",
+
+  status: "Always Learning. Always Building."
+};
+
+export default developer;
 ```
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/BUILD-0D1117?style=flat-square&logo=code&logoColor=34D399" />
+<img src="https://img.shields.io/badge/CREATE-0D1117?style=flat-square&logo=figma&logoColor=A78BFA" />
+<img src="https://img.shields.io/badge/EVOLVE-0D1117?style=flat-square&logo=github&logoColor=60A5FA" />
+
+</div>
 
 I’m a developer focused on creating modern, responsive, and user-friendly web experiences. I enjoy transforming design ideas into functional interfaces while exploring maintainable code, component-driven development, and the foundations of scalable web applications.
 
@@ -121,7 +151,7 @@ A bakery landing page with a modern visual identity, responsive product presenta
 
 <br /><br />
 
-**Email:** `ADD_YOUR_EMAIL_HERE`
+**Email:** `haidarzzmuhammad.07@gmail.com`
 
 </div>
 
