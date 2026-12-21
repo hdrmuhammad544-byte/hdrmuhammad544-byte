@@ -35,8 +35,8 @@ Pati Event Reminder	An event information and reminder platform designed to help 
 > Replace or update project details, repository links, and technologies to reflect the actual state of each project.
 GitHub Stats
 <div align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=github_dark&hide_border=true" height="165" alt="GitHub stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=github_dark&hide_border=true" height="165" alt="Top languages" />
+<img src="https://github-readme-stats.vercel.app/api?username=hdrmuhammad544-byte&show_icons=true&theme=github_dark&hide_border=true" height="165" alt="GitHub stats" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=hdrmuhammad544-byte&layout=compact&theme=github_dark&hide_border=true" height="165" alt="Top languages" />
 </div>
 Currently Learning
 Modern frontend architecture and reusable component design
@@ -45,9 +45,9 @@ API integration and frontend-backend communication
 Responsive UI development and accessibility
 Clean code and maintainable web applications
 Contact
-GitHub: @YOUR_USERNAME
-LinkedIn: Your LinkedIn Profile
-Email: your-email@example.com
+GitHub: hdrmuhammad544-byte
+LinkedIn: -
+Email: haidarzzmuhammad.07@gmail.com
 ---
 <div align="center">
 Building, learning, and improving one project at a time.
