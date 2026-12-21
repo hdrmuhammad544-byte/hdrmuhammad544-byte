@@ -23,35 +23,13 @@
 
 </div>
 
-```typescript
-// ─────────────────────────────────────────
-//  DEVELOPER PROFILE
-//  github.com/hdrmuhammad544-byte
-// ─────────────────────────────────────────
+<div align="center">
 
-const developer = {
-  name: "Haidar Muhammad",
-  role: "Frontend Developer",
+<img src="./assets/identity-card.png"
+     width="100%"
+     alt="Haidar Muhammad - Developer Identity" />
 
-  passion: [
-    "Frontend Engineering",
-    "UI/UX Design",
-    "Web Application Development"
-  ],
-
-  technologies: {
-    core: ["JavaScript", "TypeScript", "Vue.js", "Next.js"],
-    exploring: ["React", "Frontend Architecture"]
-  },
-
-  philosophy:
-    "Build with purpose. Learn with curiosity.",
-
-  status: "Always Learning. Always Building."
-};
-
-export default developer;
-```
+</div>
 
 <div align="center">
 
