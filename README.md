@@ -15,7 +15,7 @@
 
 ---
 
-## <img src="https://img.shields.io/badge/01-IDENTITY-064E3B?style=for-the-badge&logo=visualstudiocode&logoColor=34D399" />
+## <img src="https://img.shields.io/badge/01-IDENTITY-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=FFFFFF" />
 
 <div align="center">
 
@@ -23,19 +23,59 @@
 
 </div>
 
+```typescript
+// ─────────────────────────────────────────
+//  DEVELOPER PROFILE
+//  github.com/hdrmuhammad544-byte
+// ─────────────────────────────────────────
+
+interface Developer {
+  name: string;
+  role: string;
+  interests: string[];
+  technologies: {
+    primary: string[];
+    exploring: string[];
+  };
+  philosophy: string;
+  status: string;
+}
+
+const haidar: Developer = {
+  name: "Haidar Muhammad",
+  role: "Frontend Developer",
+
+  interests: [
+    "Frontend Engineering",
+    "UI/UX Design",
+    "Web Application Development"
+  ],
+
+  technologies: {
+    primary: [
+      "JavaScript",
+      "TypeScript",
+      "Vue.js",
+      "Next.js"
+    ],
+    exploring: [
+      "React",
+      "Frontend Architecture"
+    ]
+  },
+
+  philosophy: "Build with purpose. Learn with curiosity.",
+  status: "Always Learning. Always Building."
+};
+
+export default haidar;
+```
+
 <div align="center">
 
-<img src="./assets/identity-card.png"
-     width="100%"
-     alt="Haidar Muhammad - Developer Identity" />
-
-</div>
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/BUILD-0D1117?style=flat-square&logo=code&logoColor=34D399" />
-<img src="https://img.shields.io/badge/CREATE-0D1117?style=flat-square&logo=figma&logoColor=A78BFA" />
-<img src="https://img.shields.io/badge/EVOLVE-0D1117?style=flat-square&logo=github&logoColor=60A5FA" />
+<img src="https://img.shields.io/badge/BUILD-1E1E1E?style=flat-square&logo=code&logoColor=007ACC" />
+<img src="https://img.shields.io/badge/CREATE-1E1E1E?style=flat-square&logo=figma&logoColor=A78BFA" />
+<img src="https://img.shields.io/badge/EVOLVE-1E1E1E?style=flat-square&logo=github&logoColor=4FC1FF" />
 
 </div>
 
