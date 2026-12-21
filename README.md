@@ -63,7 +63,7 @@ export default developer;
 
 I’m a developer focused on creating modern, responsive, and user-friendly web experiences. I enjoy transforming design ideas into functional interfaces while exploring maintainable code, component-driven development, and the foundations of scalable web applications.
 
-- 🎓 Vocational student in Computer Network Engineering & Telecommunications (TJKT)
+- 🎓 Vocational student Tunas Harapan Pati majoring in Computer Network Engineering & Telecommunications (TJKT)
 - 🧩 Interested in frontend architecture, interface design, and usability
 - 🛠️ Learning through hands-on projects and industry experience
 - 🌿 Continuously improving my development workflow and technical foundation
